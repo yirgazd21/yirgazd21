@@ -35,8 +35,8 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [Gulit Ecommerce](https://gulitecommerce.vercel.app/) | Full stack web app with auth, REST API & real-time features | React, Node.js, MongoDB |
-| [🚀 Project Beta](#) | *(Add your own project description here)* | TypeScript, REST API |
+| [Gulit Ecommerce](https://gulitecommerce.vercel.app/) | Full stack Distributed ecommerce web app with auth, REST API & real-time features | React, Node.js, MongoDB |
+| [🚀 YZd Food](https://yzdfood.vercel.app/) | *(Add your own project description here)* | TypeScript, REST API |
 
 > 💡 *Replace the project rows above with links to your real GitHub repos!*
 
