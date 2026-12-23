@@ -1,62 +1,62 @@
-<!-- GitHub Profile README — yirgazd21 -->
+<div align="center">
 
-<h1 align="center">👋 Hi, I'm Yirgalem Zegeye</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=230&section=header&text=Yirgalem%20Zegeye&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&animation=fadeIn" alt="Yirgalem Zegeye" />
 
-<p align="center">
-  <b>Full Stack Developer in progress</b> · Software Engineering Student @ Debre Berhan University<br/>
-  Building with JavaScript, React & Node.js · Turning ideas into real apps
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+full-stack+web+apps;React+%7C+Node.js+%7C+TypeScript;Exploring+AI+and+Machine+Learning;Always+learning%2C+always+shipping" alt="Typing animation" />
 
----
+<br/>
 
-### 🛠️ Tech Stack
+<img src="https://komarev.com/ghpvc/?username=yirgazd21&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/yirgazd21?tab=followers"><img src="https://img.shields.io/github/followers/yirgazd21?style=for-the-badge&color=7c3aed" alt="Followers" /></a>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+</div>
 
----
+## 👨‍💻 About Me
 
-### 📊 GitHub Stats
+```typescript
+const yirgalem = {
+  role: "Software Engineer / Full-Stack Developer",
+  stack: ["MongoDB", "Express", "React", "Node.js"],
+  alsoWorkingWith: ["TypeScript", "Python", "Kotlin"],
+  interests: ["Web Apps", "AI / ML", "Real-time Systems"],
+};
+```
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yirgazd21&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yirgazd21&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
-</p>
+## 🛠️ Tech Stack
 
----
+<div align="center">
+<img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,html,css,react,tailwind,nodejs,express,mongodb,cypress,git,github,vscode&perline=8" alt="Tech stack" />
+</div>
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [Gulit Ecommerce](https://gulitecommerce.vercel.app/) | Full stack Distributed ecommerce web app with auth, REST API & real-time features | React, Node.js, MongoDB |
-| [🚀 YZd Food](https://yzdfood.vercel.app/) | *(Add your own project description here)* | TypeScript, REST API |
+| Project | About | Tech |
+|---|---|---|
+| [**My Portfolio**](https://github.com/yirgazd21/my-portfolio) | Animated portfolio with theme switching and admin controls | MERN, Tailwind, Framer Motion |
+| [**ThermoCast**](https://github.com/yirgazd21/thermocast-ai-simulaltion-) | Smart thermostat simulator with real-time animations | Python, Tkinter |
+| [**Lost & Found Ethiopia**](https://github.com/yirgazd21/Lost-Found-Ethiopia) | Lost-and-found application | TypeScript |
+| [**Collaborative Editor**](https://github.com/yirgazd21/Real-time-collaborative-document-editor) | Real-time document editing | JavaScript |
+| [**Gulit E-commerce**](https://github.com/yirgazd21/Distributed-Gulit_ecommerce) | Distributed e-commerce platform | JavaScript |
 
-> 💡 *Replace the project rows above with links to your real GitHub repos!*
+## 📊 GitHub Analytics
 
----
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yirgazd21&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yirgazd21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=yirgazd21&theme=tokyonight&hide_border=true" alt="Streak" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yirgazd21&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+</div>
 
-### 🌱 Currently Learning
+## 🐍 Contribution Snake
 
-- Advanced TypeScript patterns
-- System design & architecture
-- Open source contributions
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake.svg" alt="Contribution snake" />
+</picture>
 
----
+### 🤝 Let's build something together
 
-### 📬 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/-yirgazd21-181717?style=flat-square&logo=github)](https://github.com/yirgazd21)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/yirgalem-zegeye)
-
----
-
-<p align="center">
-  <i>"Code is not just instructions for a machine — it's a craft."</i>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=120&section=footer" alt="" />
+</div>
