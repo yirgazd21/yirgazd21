@@ -13,19 +13,20 @@
 
 ## 👨‍💻 About Me
 
-```typescript
-const yirgalem = {
-  role: "Software Engineer / Full-Stack Developer",
-  stack: ["MongoDB", "Express", "React", "Node.js"],
-  alsoWorkingWith: ["TypeScript", "Python", "Kotlin"],
-  interests: ["Web Apps", "AI / ML", "Real-time Systems"],
-};
-```
+I'm a software engineer and full-stack developer who enjoys building web applications with the MERN stack.
+
+- 🔭 I work mainly with **MongoDB, Express, React and Node.js**
+- 🧰 I also use **TypeScript, Python, Java, C++, PHP and Kotlin**
+- 📋 I use **Jira** for project management
+- 🌱 I'm interested in **AI / machine learning** and **real-time systems**
+- 🤝 I'm open to collaborating on interesting projects
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,html,css,react,tailwind,nodejs,express,mongodb,cypress,git,github,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,php,kotlin,html,css,react,tailwind,nodejs,express,mongodb,cypress,git,github&perline=9" alt="Tech stack" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
 </div>
 
 ## 🚀 Featured Projects
@@ -45,7 +46,7 @@ const yirgalem = {
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yirgazd21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 <br/>
 <img src="https://streak-stats.demolab.com?user=yirgazd21&theme=tokyonight&hide_border=true" alt="Streak" />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yirgazd21&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yirgazd21&theme=tokyonight" alt="Contribution graph" />
 </div>
 
 ## 🐍 Contribution Snake
@@ -55,6 +56,10 @@ const yirgalem = {
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake.svg" alt="Contribution snake" />
 </picture>
+
+</div>
+
+<div align="center">
 
 ### 🤝 Let's build something together
 
