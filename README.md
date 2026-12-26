@@ -1,148 +1,205 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=230&section=header&text=Yirgalem%20Zegeye&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20%26%20Android%20Developer&descAlignY=60&animation=fadeIn" alt="Yirgalem Zegeye" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e3a8a,100:6d28d9&height=220&section=header&text=Yirgalem%20Zegeye&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20%26%20Android%20Engineer%20%E2%80%A2%20Software%20Engineering%20%40%20DBU&descSize=16&descAlignY=62&animation=fadeIn" alt="Yirgalem Zegeye Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+full-stack+web+apps;React+%7C+Node.js+%7C+TypeScript;Android+apps+with+Kotlin;Always+learning%2C+always+shipping" alt="Typing animation" />
+<a href="https://yzdportfolio.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Architecting+resilient+full-stack+web+systems;Building+real-time+collaborative+applications;Crafting+native+Android+apps+with+Kotlin;System+Design+%7C+Auth+%26+Security+%7C+Distributed+Data" alt="Engineering Focus" />
+</a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=yirgazd21&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-<a href="https://github.com/yirgazd21?tab=followers"><img src="https://img.shields.io/github/followers/yirgazd21?style=for-the-badge&color=7c3aed" alt="Followers" /></a>
+<a href="https://yzdportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-yzdportfolio.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://github.com/yirgazd21?tab=repositories"><img src="https://img.shields.io/badge/Repositories-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://github.com/yirgazd21?tab=followers"><img src="https://img.shields.io/github/followers/yirgazd21?style=for-the-badge&logo=github&color=6D28D9&labelColor=0F172A" alt="Followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=yirgazd21&style=for-the-badge&color=2563EB&labelColor=0F172A&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
-## 👨‍💻 About Me
+---
 
-I'm a Software Engineering student at **Debre Birhan University, Ethiopia**, and a full-stack and Android developer. I enjoy the whole development lifecycle, from interface design and backend systems to database architecture and native Android apps.
+## Engineering Profile
 
-- 🔭 Building real-world web and mobile applications
-- 🧠 Interested in system design, database architecture, authentication and application security
-- 🌱 Learning modern technologies and software engineering practices
-- 🤝 Open to collaboration, internships and software development opportunities
+<table>
+<tr>
+<td width="58%" valign="top">
 
-## 🛠️ Tech Stack
+I am a Software Engineering student at **Debre Birhan University, Ethiopia**, focused on designing and shipping production-grade web platforms and native Android applications. My work spans the full lifecycle—from relational and document schema modeling, authentication, and fault-tolerant APIs to responsive interfaces and on-device mobile services.
 
-### Languages
+**Core Focus Areas**
+- **Distributed & Real-Time Systems:** Failover strategies, write mirroring, WebSocket presence, and collaborative state synchronization.
+- **Application Security & Auth:** JWT/OAuth flows, role-based access control (RBAC), and modular monolith boundaries.
+- **Native Android Engineering:** Background monitoring via Accessibility Services, reactive state with Coroutines/StateFlow, and local persistence with Room.
 
-<img src="https://skillicons.dev/icons?i=js,ts,java,python,cpp,cs,php,kotlin,html,css&perline=9" alt="Languages" />
+</td>
+<td width="42%" valign="top">
 
-JavaScript, TypeScript, Java, Python, C++, C#, PHP, Kotlin, HTML, CSS
+```yaml
+engineer:
+  name: Yirgalem Zegeye
+  handle: yirgazd21
+  location: Ethiopia (UTC+3)
+  education: B.Sc. Software Engineering (DBU)
 
-### Frontend
+current_work:
+  - SEIMS Supervisor Module (Modular Monolith)
+  - SafeLense AI (Visual Content Analysis)
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&perline=9" alt="Frontend" />
+open_to:
+  - Software Engineering Internships
+  - Full-Stack & Android Roles
+  - Open-Source & Systems Collaboration
+```
 
-React, React Native, Next.js, Vite, Tailwind CSS, responsive design
+</td>
+</tr>
+</table>
 
-### Backend
+---
 
-<img src="https://skillicons.dev/icons?i=nodejs,express&perline=9" alt="Backend" />
+## Technical Architecture & Stack
 
-Node.js, Express, REST APIs, JWT, OAuth, Socket.IO, MVC
+| Domain | Technologies & Frameworks | Architecture & Practices |
+| :--- | :--- | :--- |
+| **Languages** | `TypeScript` `JavaScript` `Kotlin` `Python` `Java` `C++` `C#` `PHP` `HTML5` `CSS3` | Strong typing, async concurrency, OOP & functional patterns |
+| **Frontend & Mobile** | `React` `Next.js` `React Native` `Vite` `Tailwind CSS` `Framer Motion` `TipTap` | Responsive UI, state management, rich-text & real-time editors |
+| **Backend & APIs** | `Node.js` `Express` `FastAPI` `Socket.IO` `REST APIs` | MVC, decoupled modular monoliths, JWT/OAuth, RBAC, failover |
+| **Native Android** | `Kotlin` `Android SDK` `Room` `Coroutines` `StateFlow` | Accessibility Services, local-first storage, reactive streams |
+| **Databases & ORMs** | `PostgreSQL` `MongoDB` `MySQL` `SQLite` `Prisma` `Mongoose` | Relational & document modeling, migrations, indexing, write mirroring |
+| **Tooling & QA** | `Git` `GitHub` `Cypress` `Postman` `Linux` `Jira` `npm` `Android Studio` | E2E testing, API verification, agile tracking, CI/CD workflows |
 
-### Android
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,python,react,nextjs,tailwind,nodejs,express,fastapi,postgres,mongodb,prisma,androidstudio,git,linux,cypress&perline=17" alt="Core Stack Icons" />
+</div>
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&perline=9" alt="Android" />
+---
 
-Kotlin, Accessibility Services, Room, Coroutines, StateFlow
+## Featured Engineering Projects
 
-### Databases & ORM
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,prisma&perline=9" alt="Databases & ORM" />
-
-MongoDB, Mongoose, MySQL, PostgreSQL, SQLite, Prisma
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,visualstudio,androidstudio,postman,linux,npm,cypress&perline=9" alt="Tools" />
-
-Git, GitHub, Visual Studio, Android Studio, Postman, Linux, npm, Cypress, Jira
-
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-
-## 🚀 Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🛒 Gulit E-Commerce
-**Languages:** JavaScript, HTML, CSS<br/>
-`MongoDB` `Express` `React` `Node.js`
+`Distributed Systems` · `Multi-Vendor`
 
-Multi-vendor marketplace with buyer, seller and admin portals, seller verification, and server failover with write mirroring.
+Multi-vendor marketplace featuring dedicated buyer, seller, and admin portals, seller verification workflows, and **server failover with write mirroring** for high availability.
 
-[**🌐 Live Demo**](https://gulitecommerce.vercel.app/) · [**💻 Code**](https://github.com/yirgazd21/Distributed-Gulit_ecommerce)
+**Stack:** `MongoDB` `Express` `React` `Node.js`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://gulitecommerce.vercel.app/)
+[![Source](https://img.shields.io/badge/Source_Code-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/yirgazd21/Distributed-Gulit_ecommerce)
+
+</td>
+<td width="50%" valign="top">
 
 ### 📝 SyncWrite
-**Languages:** JavaScript, HTML, CSS<br/>
-`React` `TipTap` `Express` `Socket.IO` `MongoDB`
+`Real-Time Collaboration` · `WebSockets`
 
-Real-time document editor with live presence, role-based sharing, revision history and export to PDF, Word or Markdown.
+Collaborative document editor supporting live multi-user presence, role-based sharing permissions, revision history, and multi-format export (**PDF, Word, Markdown**).
 
-[**🌐 Live Demo**](https://syncwrite-ruddy.vercel.app/) · [**💻 Code**](https://github.com/yirgazd21/Real-time-collaborative-document-editor)
+**Stack:** `React` `TipTap` `Express` `Socket.IO` `MongoDB`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://syncwrite-ruddy.vercel.app/)
+[![Source](https://img.shields.io/badge/Source_Code-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/yirgazd21/Real-time-collaborative-document-editor)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🔖 SmartBookmark
-**Languages:** JavaScript, HTML, CSS<br/>
-`React` `Express` `MongoDB` `Gemini AI`
+`AI Knowledge Manager` · `Gemini AI`
 
-Bookmark and knowledge manager with AI tagging and summaries, library chat, search and browser import/export.
+Intelligent bookmark and resource manager with automated **AI tagging & summarization**, conversational library chat, instant search, and browser import/export.
 
-[**🌐 Live Demo**](https://smartbookmark-kappa-five.vercel.app/) · [**💻 Code**](https://github.com/yirgazd21/smart-bookmark---resource-manager)
+**Stack:** `React` `Express` `MongoDB` `Gemini AI`
 
-### 💼 Portfolio
-**Languages:** JavaScript, HTML, CSS<br/>
-`MERN` `Tailwind CSS` `Framer Motion`
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://smartbookmark-kappa-five.vercel.app/)
+[![Source](https://img.shields.io/badge/Source_Code-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/yirgazd21/smart-bookmark---resource-manager)
 
-Animated portfolio with light and dark themes, an admin dashboard and contact form notifications.
-
-[**🌐 Live Demo**](https://yzdportfolio.vercel.app/) · [**💻 Code**](https://github.com/yirgazd21/my-portfolio)
+</td>
+<td width="50%" valign="top">
 
 ### 🏠 HomeLink Ethiopia
-**Languages:** TypeScript, JavaScript, Python, CSS, HTML<br/>
-`Next.js` `React` `Node.js` `Express` `MongoDB` `FastAPI`
+`PropTech Platform` · `Polyglot Backend`
 
-Housing platform connecting tenants, landlords and property managers in Ethiopia.
+Housing marketplace connecting tenants, landlords, and property managers across Ethiopia with a hybrid Node.js and Python microservices architecture.
 
-[**🌐 Live Demo**](https://homelink-et.vercel.app/) · [**💻 Code**](https://github.com/HomeLink-Ethiopia/HomeLink-Ethiopia)
+**Stack:** `Next.js` `React` `Node.js` `Express` `FastAPI` `MongoDB`
 
-### 🎓 [Internship Management System (SEIMS)](https://github.com/DBU-SE-Internship/SE-internship-management-system)
-**Languages:** TypeScript<br/>
-`Next.js` `TypeScript` `Express` `PostgreSQL` `Prisma` `Socket.IO`
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://homelink-et.vercel.app/)
+[![Source](https://img.shields.io/badge/Source_Code-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/HomeLink-Ethiopia/HomeLink-Ethiopia)
 
-A team-built university platform using a decoupled modular monolith. I'm working on the Supervisor module: student management, tasks, attendance, submission reviews and performance evaluation.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 SEIMS — Internship Management
+`Modular Monolith` · `Team Engineering`
+
+University-scale internship platform built on a decoupled modular monolith. Leading the **Supervisor Module**: student tracking, task lifecycles, attendance, submission reviews, and evaluations.
+
+**Stack:** `Next.js` `TypeScript` `Express` `PostgreSQL` `Prisma` `Socket.IO`
+
+[![Source](https://img.shields.io/badge/Source_Code-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/DBU-SE-Internship/SE-internship-management-system)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🛡️ SafeLense AI
-**Languages:** Kotlin<br/>
-`Kotlin` `Android SDK` `Room` `Coroutines`
+`Native Android` · `On-Device Safety`
 
-Android app that monitors selected apps and warns when visible text matches configurable keyword rules. Next focus: visual content analysis.
+Android application leveraging **Accessibility Services** to monitor selected apps and trigger warnings on configurable keyword rules. Currently expanding into **visual content analysis**.
 
-### ✨ More
+**Stack:** `Kotlin` `Android SDK` `Room` `Coroutines` `StateFlow`
 
-- [ThermoCast](https://github.com/yirgazd21/thermocast-ai-simulaltion-): animated thermostat simulator (**Language:** Python)
+`In Active Development`
 
-## 📊 GitHub Analytics
+</td>
+</tr>
+</table>
 
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yirgazd21&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yirgazd21&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<details>
+<summary><b>Additional Projects & Experiments</b></summary>
 <br/>
-<img src="https://streak-stats.demolab.com?user=yirgazd21&theme=tokyonight&hide_border=true" alt="Streak" />
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yirgazd21&theme=tokyonight" alt="Contribution graph" />
-</div>
 
-## 🐍 Contribution Snake
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Developer Portfolio** | Animated personal site with dark/light theming, admin dashboard, and contact notifications. | `MERN` `Tailwind CSS` `Framer Motion` | [Live](https://yzdportfolio.vercel.app/) · [Code](https://github.com/yirgazd21/my-portfolio) |
+| **ThermoCast** | Animated thermostat behavior simulator and visualization experiment. | `Python` | [Code](https://github.com/yirgazd21/thermocast-ai-simulaltion-) |
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake.svg" alt="Contribution snake" />
-</picture>
+</details>
 
-</div>
+---
+
+## GitHub Telemetry & Contributions
 
 <div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=yirgazd21&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&icon_color=7c3aed&text_color=c9d1d4&hide_border=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yirgazd21&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d4&hide_border=true" alt="Top Languages" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=yirgazd21&theme=tokyonight&background=0d1117&ring=38bdf8&fire=7c3aed&currStreakLabel=38bdf8&hide_border=true" alt="GitHub Streak" />
+  <br/><br/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yirgazd21&theme=tokyonight" alt="Contribution Summary" />
+</div>
 
-### 🤝 Let's build something together
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/yirgazd21/yirgazd21/output/snake.svg" alt="Contribution Snake" />
+  </picture>
+</div>
 
-*Building solutions, learning continuously, and turning ideas into reality through code.*
+---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=120&section=footer" alt="" />
+<div align="center">
+
+**Open to impactful engineering problems, internships, and technical collaborations.**
+
+[![Visit Portfolio](https://img.shields.io/badge/Explore_Full_Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=0F172A)](https://yzdportfolio.vercel.app/)
+[![Explore Repositories](https://img.shields.io/badge/Browse_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yirgazd21?tab=repositories)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e3a8a,100:6d28d9&height=110&section=footer" alt="Footer Wave" />
+
 </div>
